@@ -118,6 +118,12 @@ Visit `http://localhost:3000` to see the application.
 7. Run `npm run dev` to start development server
 8. Test the complete flow: free trial → payment → ad generation
 
+**For detailed setup instructions, see:**
+- `QUICK_START.md` - 5-minute setup guide
+- `DEPLOYMENT.md` - Production deployment guide
+- `AI_SETUP.md` - AI provider configuration
+- `STRIPE_SETUP.md` - Payment processing setup
+
 ## API Endpoints
 
 - `GET /api/ai-status` - Check AI provider configuration

@@ -22,7 +22,7 @@
 ## Step 4: Configure Facebook Login
 1. Go to Facebook Login > Settings
 2. Add these Valid OAuth Redirect URIs:
-   - `https://glass-box-ai-web.vercel.app/api/auth/callback/meta`
+   - `https://your-domain.com/api/auth/callback/meta`
    - `http://localhost:3000/api/auth/callback/meta` (for development)
 
 ## Step 5: Configure Marketing API
