@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import Stripe from 'stripe'
-import { createClient } from '@/lib/supabase/server'
+// import { createClient } from '@/lib/supabase/server' // Commented out for now
 
 export const runtime = 'nodejs'
 

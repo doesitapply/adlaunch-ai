@@ -78,13 +78,13 @@ export class AIService {
           size: '1024x1024',
           // Ask for a hosted URL when available; SDK may return url or base64
           response_format: 'url',
-        } as any)
+        })
 
-        const url = (img as any)?.data?.[0]?.url as string | undefined
+        const url = img?.data?.[0]?.url as string | undefined
         if (url) {
           return { imageUrl: url, altText: `${companyName} - ${headline}` }
         }
-      } catch (e) {
+      } catch {
         console.warn('OpenAI image generation failed; falling back to placeholder')
       }
     }

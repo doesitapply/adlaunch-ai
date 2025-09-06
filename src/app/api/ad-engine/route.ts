@@ -113,7 +113,7 @@ export async function POST(req: NextRequest) {
     try {
       const img = await aiService.generateAdImage(project.business_name, adVariations[0].headline)
       adImageUrl = img.imageUrl || ''
-    } catch (e) {
+    } catch {
       console.warn('Ad image generation failed; proceeding without image')
     }
 

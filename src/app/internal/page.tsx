@@ -8,6 +8,7 @@ import { Label } from '@/components/ui/label'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Loader2, Copy, ExternalLink } from 'lucide-react'
 import { toast } from 'sonner'
+import Image from 'next/image'
 
 interface Prospect {
   id: string
@@ -117,9 +118,11 @@ export default function InternalPage() {
               <CardContent>
                 {prospect.generated_ad_image_url ? (
                   <div className="space-y-4">
-                    <img
+                    <Image
                       src={prospect.generated_ad_image_url}
                       alt="Generated ad"
+                      width={400}
+                      height={300}
                       className="w-full max-w-md mx-auto rounded-lg shadow-lg"
                     />
                     <div className="flex gap-2">

@@ -7,6 +7,7 @@ import { Input } from '@/components/ui/input'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Loader2 } from 'lucide-react'
 import { toast } from 'sonner'
+import Image from 'next/image'
 
 type Prospect = {
   id: string
@@ -61,7 +62,7 @@ export default function TryFreeForm() {
         {result && (
           <div className="mt-6 space-y-4">
             {result.generated_ad_image_url ? (
-              <img src={result.generated_ad_image_url} alt="Ad" className="rounded-lg border" />
+              <Image src={result.generated_ad_image_url} alt="Ad" width={400} height={300} className="rounded-lg border" />
             ) : (
               <p className="text-sm text-gray-600">No image generated (demo mode).</p>
             )}
